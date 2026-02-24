@@ -55,7 +55,7 @@ export default function Perfil() {
                 rel="noopener noreferrer" 
                 className="group relative flex items-center justify-center w-full bg-[#8C9A81] hover:bg-[#7A886F] text-white font-medium py-4 px-6 rounded-2xl transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
               >
-                <span className="text-xl mr-3">🏔️</span>
+                <span className="text-xl mr-3"></span>
                 <span>Turnos en Esquel</span>
               </a>
               <a 
@@ -64,7 +64,7 @@ export default function Perfil() {
                 rel="noopener noreferrer" 
                 className="group relative flex items-center justify-center w-full bg-white border-2 border-[#8C9A81] text-[#8C9A81] hover:bg-[#FDFBF7] font-medium py-4 px-6 rounded-2xl transition-all duration-300 hover:shadow-md hover:-translate-y-1"
               >
-                <span className="text-xl mr-3">🌊</span>
+                <span className="text-xl mr-3"></span>
                 <span>Turnos en Comodoro</span>
               </a>
             </div>
